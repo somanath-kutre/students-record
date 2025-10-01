@@ -1,0 +1,5 @@
+.leading-normal {
+    --tw-leading: var(--leading-normal);
+    line-height: var(--leading-normal);
+    background: antiquewhite;
+}
